@@ -1,4 +1,4 @@
-ame: Java CI with Maven
+name: Java CI with Maven
 
 # Tự động chạy mỗi khi có lệnh push hoặc pull request vào nhánh main
 on:
